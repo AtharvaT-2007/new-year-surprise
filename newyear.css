@@ -213,3 +213,21 @@ button:active {
     width: 100%;
     max-width: 250px;
 }
+html {
+    min-height: 100%;
+    overflow-y: auto;
+}
+
+body {
+    min-height: 100vh;
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto;
+    align-items: flex-start;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.welcome-card {
+    margin-bottom: 30px;
+}
